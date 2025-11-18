@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F1F1F5">
+
+    <!-- PREMIUM GRADIENT HEADER -->
+    <RelativeLayout
+        android:id="@+id/header"
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:padding="20dp"
+        android:background="@drawable/bg_header_gradient">
+
+        <TextView
+            android:id="@+id/tvAppTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:text="MyExpenseTracker"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#1565C0"
+            android:shadowColor="#33000000"
+            android:shadowRadius="6" />
+
+
+
+        <!-- FIXED TOTAL CARD FLOATING -->
+        <LinearLayout
+            android:id="@+id/cardTotal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/tvAppTitle"
+            android:layout_marginTop="20dp"
+            android:padding="18dp"
+            android:orientation="vertical"
+            android:background="@drawable/bg_glass"
+            android:elevation="14dp"
+            android:translationZ="10dp"
+            android:clipToPadding="false">
+
+
+        <!-- LABEL -->
+            <TextView
+                android:id="@+id/tvTotalLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Total Pengeluaran"
+                android:textSize="16sp"
+                android:textColor="#222"
+                android:textStyle="bold" />
+
+            <!-- ROW TOTAL & ICON (RAPI) -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="end"
+                android:layout_marginTop="6dp">
+
+                <TextView
+                    android:id="@+id/tvTotal"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Rp 0"
+                    android:textStyle="bold"
+                    android:textSize="19sp"
+                    android:textColor="@color/purple_500"
+                    android:paddingEnd="8dp" />
+
+
+            </LinearLayout>
+        </LinearLayout>
+
+    </RelativeLayout>
+
+    <!-- FLOATING STATISTIC CARDS -->
+    <LinearLayout
+        android:id="@+id/statsContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/header"
+        android:layout_marginTop="-40dp"
+        android:padding="12dp"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <!-- CARD: HARI INI -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:padding="14dp"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="@drawable/bg_glass"
+            android:elevation="7dp"
+            android:layout_margin="6dp">
+
+            <TextView
+                android:id="@+id/tvToday"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Hari Ini: Rp 0"
+                android:textSize="14sp"
+                android:textColor="#444" />
+        </LinearLayout>
+
+        <!-- CARD: MINGGU -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:padding="14dp"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="@drawable/bg_glass"
+            android:elevation="7dp"
+            android:layout_margin="6dp">
+
+            <TextView
+                android:id="@+id/tvWeek"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Minggu Ini: Rp 0"
+                android:textSize="14sp"
+                android:textColor="#444" />
+        </LinearLayout>
+
+        <!-- CARD: BULAN -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:padding="14dp"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="@drawable/bg_glass"
+            android:elevation="7dp"
+            android:layout_margin="6dp">
+
+            <TextView
+                android:id="@+id/tvMonth"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Bulan Ini: Rp 0"
+                android:textSize="14sp"
+                android:textColor="#444" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- LIST OF EXPENSES -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerExpense"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/statsContainer"
+        android:padding="8dp" />
+
+    <!-- FAB -->
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/fabAdd"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentEnd="true"
+        android:layout_margin="24dp"
+        app:tint="@android:color/white"
+        app:backgroundTint="@color/purple_500"
+        android:src="@drawable/ic_add" />
+</RelativeLayout>

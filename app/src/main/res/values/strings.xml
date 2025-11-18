@@ -1,0 +1,11 @@
+<resources>
+
+    <string name="app_name">MyExpenseTrackerDzaki110</string>
+
+    <!-- Tambahan untuk perbaikan error -->
+    <string name="total_default">Total: Rp 0</string>
+    <string name="today_default">Hari Ini: Rp 0</string>
+    <string name="week_default">Minggu Ini: Rp 0</string>
+    <string name="month_default">Bulan Ini: Rp 0</string>
+
+</resources>

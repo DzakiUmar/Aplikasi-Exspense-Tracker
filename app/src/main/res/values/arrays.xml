@@ -1,0 +1,23 @@
+<resources>
+    <string-array name="kategori_array">
+        <item>Makanan</item>
+        <item>Transportasi</item>
+        <item>Hiburan</item>
+        <item>Belanja</item>
+        <item>Kesehatan</item>
+        <item>Pendidikan</item>
+        <item>Tagihan</item>
+        <item>Internet</item>
+        <item>Investasi</item>
+        <item>Tabungan</item>
+        <item>Hadiah</item>
+        <item>Hobi</item>
+        <item>Perjalanan</item>
+        <item>Perlengkapan Rumah</item>
+        <item>Perawatan Diri</item>
+        <item>Hewan Peliharaan</item>
+        <item>Donasi</item>
+        <item>Darurat</item>
+        <item>Lainnya</item>
+    </string-array>
+</resources>
